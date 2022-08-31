@@ -2,14 +2,14 @@ In diesem Wiki finden Sie grundlegende Informationen über Software und Literatu
 
 - [#dariahTeach Lernplattform für die digitalen Geisteswissenschaften](./DMGK-dariahTeach)
 - [Lernvideos im Angebot von HS & LinkedIn Learning](./DMGK-Lernvideos)
-- [Linux terminal cheat sheet](./DMGK-commandLINUX)
-- [Windows command line cheat sheet](./DMGK_commandWIN)
+- [Linux terminal cheat sheet](./DMGK-LINUX-Commandline)
+- [Windows command line cheat sheet](./DMGK-WINDOWS-Commandline)
 - [RDF & Semantic Web](./DMGK-RDF)
 - [XML](./DMGK-XML)
+- [XML editors](./DMGK-XML-Editors) 
 - [XQuery](./DMGK-XQuery)
-- [XSLT](./DGMK_XSLT)
+- [XSLT](./DGMK-XSLT)
 - [Working with Gitlab](./DMGK-GITLAB)
-- [XML editors](./DMGK-Editors) 
 
 Für die öffentliche ZOTERO Gruppe mit weiterführender Literatur kann eine Mitgliedschaft beantragt werden: https://www.zotero.org/groups/2503448/dmgk_digital_editing
 
