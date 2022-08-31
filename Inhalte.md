@@ -1,6 +1,4 @@
-# Willkommen in unserem Kurs-Wiki!
-
-Hier finden Sie grundlegende Informationen über Software und Literatur für die digitale Editorik, aber auch Links zu externen Trainingsangeboten:
+In diesem Wiki finden Sie grundlegende Informationen über Software und Literatur für die digitale Editorik, aber auch Links zu externen Trainingsangeboten:
 
 - [#dariahTeach Lernplattform für die digitalen Geisteswissenschaften](./DMGK_dariahTeach.md)
 - [Lernvideos im Angebot von HS & LinkedIn Learning](./DMGK_Videos.md)
