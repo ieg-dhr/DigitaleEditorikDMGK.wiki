@@ -21,3 +21,5 @@ http://www.rheinische-geschichte.lvr.de/Orte-und-Raeume/fuerstbistum-luettich/DE
 ### Wikipedia Artikel über die Gemeinde Petit-Rechain
 
 https://de.wikipedia.org/wiki/Petit-Rechain
+
+![Belgium](https://github.com/ieg-dhr/DigitaleEditorikDMGK/blob/main/Images/1730_Homann_Heirs_Map_of_Belgium_and_Luxembourg_-_Geographicus_-_BelgiumCatholicum-hmhr-1747.jpg)
