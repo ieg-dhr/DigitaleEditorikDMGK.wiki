@@ -23,3 +23,7 @@ http://www.rheinische-geschichte.lvr.de/Orte-und-Raeume/fuerstbistum-luettich/DE
 https://de.wikipedia.org/wiki/Petit-Rechain
 
 ![Belgium](https://github.com/ieg-dhr/DigitaleEditorikDMGK/blob/main/Images/1730_Homann_Heirs_Map_of_Belgium_and_Luxembourg_-_Geographicus_-_BelgiumCatholicum-hmhr-1747.jpg)
+
+*Johann Homann: Belgium Catholicum seu Decem provinciae Germaniae Inferioris cum  confiniis Germaniae sup. et Franciae…  - Carte des Pais Bas Catholiques  ou des X Provinces de l'Allemagne Inférieure etc.: legitime omnia  delineata et ad ductum observationum astronomicarum, nec non  geometricarum operationum a Cassinio, Snellio, Muschenbrokio aliisque  rite habitarum, examinata studiosissime et representa a Tob. Maiero  math. cult.: dessinée au juste selon les exactes observations  astronomiques et operations geometriques de Messr. Cassini, Snellius,  Muschenbrok etc. dressée par Sr. Tobias Maier (A beautifully detailed c. 1730 J. B. Homann map of Belgium and  Luxembourg.  Depicts Belgium and Luxembourg as well as parts of Holland,  France and Germany), Nürnberg 1747, veröffentlicht in: Major Atlas Scholasticus Ex Triginta sex Generalibus et Specialibus Mappis Homannianis, c. 1752*
+
+[QUELLE: WIKIMEDIA COMMONS](https://commons.wikimedia.org/wiki/File:1730_Homann_Heirs_Map_of_Belgium_and_Luxembourg_-_Geographicus_-_BelgiumCatholicum-hmhr-1747.jpg)
