@@ -1,6 +1,6 @@
 In diesem Wiki finden Sie grundlegende Informationen über Software und Literatur für die digitale Editorik, aber auch Links zu externen Trainingsangeboten:
 
-- [#dariahTeach Lernplattform für die digitalen Geisteswissenschaften](./DMGK dariahTeach)
+- [#dariahTeach Lernplattform für die digitalen Geisteswissenschaften](./wiki/DMGK-dariahTeach)
 - [Lernvideos im Angebot von HS & LinkedIn Learning](./DMGK_Videos.md)
 - [Linux terminal cheat sheet](./DMGK_commandLINUX.md)
 - [Windows command line cheat sheet](./DMGK_commandWIN.md)
