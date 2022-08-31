@@ -1,3 +1,3 @@
 Welcome to the DigitaleEditorikDMGK wiki!
 
-Willkommen zum Digitale EditorikDMGK wiki!
+Willkommen im DigitaleEditorikDMGK Wiki!
